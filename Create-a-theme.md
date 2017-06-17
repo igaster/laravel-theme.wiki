@@ -17,6 +17,7 @@ Important notes:
 - ASSET_PATH is relative to public path. You should create this folder too!
 - VIEWS_PATH should be your current folder. If you set to another value it will be ignored. The purpose of this setting is to provide some info to the `theme:package` command if you want to make a distirbutable theme package
 - THEME_PARENT is the name of the parent theme. Set it to `null` if this is a stand-alone theme
+- You can add any additionaly configuration into the json file. You may access to your own settings with `Theme:getSetting('key')` & `Theme:setSetting('key','value')` at runtime.
 
 Tip: You can use `theme:create` command to automate these steps!
 
@@ -56,7 +57,7 @@ The format for every theme is very simple:
     /*
     |--------------------------------------------------------------------------
     | Custom configuration. You can add your own custom keys.
-    | Retrieve these values with Theme::config('key'). e.g.:
+    | Use Theme::getSetting('key') & Theme::setSetting('key', 'value') to access them
     |--------------------------------------------------------------------------
     */
     'key'           => 'value', 
