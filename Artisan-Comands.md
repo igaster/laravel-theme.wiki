@@ -37,8 +37,8 @@ artisan theme:create
 
 Summary:
 - Theme name: dummyTheme
-- Views Path: ../laravel-app/resources/themes/dummyTheme
-- Asset Path: ../laravel-app/public/dummyTheme
+- Views Path: laravel-app/resources/themes/dummyTheme
+- Asset Path: laravel-app/public/dummyTheme
 - Extends Theme: Main Theme
 
  Create Theme? (yes/no) [yes]:
