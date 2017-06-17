@@ -57,3 +57,15 @@ Theme packages are archives that contain both the Views & Assets folder of a The
 ### theme:install
 
 Will install a theme from a theme package. Views & Assets folders will be created for the theme. 
+
+```sh
+artisan theme:install
+
+ Select a theme to install::
+  [0] theme-admin
+  [1] theme-client
+ > 0
+
+Theme views installed to path [laravel-app/resources/themes/admin]
+Theme assets installed to path [laravel-app/public/admin]
+```
