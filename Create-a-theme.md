@@ -1,3 +1,5 @@
+## Configure a theme with a `themes.json` file
+
 Into your views path create a new folder and then create a `theme.json` file with some configuration:
 
 ```
@@ -16,7 +18,7 @@ Important notes:
 - VIEWS_PATH is actually your current folder. If you set to another value it will be ignored. The purpose of this setting is to provide some info to the theme:package command if you want to make a distirbutable theme package
 - THEME_PARENT is the name of the parent theme. Set it to `null` if this is a stand-alone theme
 
-* Setting a theme within the `config/themes.php` file
+## Configure a theme within the `config/themes.php` file
 
 Heads up: Defining a theme is completely optional. You may not touch the config file as long as the defaults fits you! 
 If you want more control then you can define your themes in the `themes` array in [config/themes.php](https://github.com/igaster/laravel-theme/blob/master/src/config.php). 
