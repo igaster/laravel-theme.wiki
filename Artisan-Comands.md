@@ -56,7 +56,7 @@ Theme packages are archives that contain both the Views & Assets folder of a The
 
 ### theme:install
 
-Will install a theme from a theme package. Views & Assets folders will be created for the theme. 
+Will install a theme from a theme package. Views & Assets folders will be created for the theme. Theme information will be extracted from the `themes.json` file inside the archive.
 
 ```sh
 artisan theme:install
