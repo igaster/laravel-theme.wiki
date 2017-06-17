@@ -1,5 +1,7 @@
 ## Configure a theme with a `themes.json` file
 
+**Tip:** You can use `theme:create` command to create a theme. These are the manual steps:
+
 Into your views path create a new folder and then create a `theme.json` file with some configuration:
 
 ```
@@ -18,8 +20,6 @@ Important notes:
 - VIEWS_PATH should be your current folder. If you set to another value it will be ignored. The purpose of this setting is to provide some info to the `theme:package` command if you want to make a distirbutable theme package
 - THEME_PARENT is the name of the parent theme. Set it to `null` if this is a stand-alone theme
 - You can add any additionaly configuration into the json file. You may access to your own settings with `Theme:getSetting('key')` & `Theme:setSetting('key','value')` at runtime.
-
-Tip: You can use `theme:create` command to automate these steps!
 
 ## Configure a theme within the `config/themes.php` file
 
