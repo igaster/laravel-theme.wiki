@@ -1,6 +1,15 @@
 ### theme:list
 
-Will show a list of your installed themes
+Will show a list of your installed themes. Example output:
+
+```sh
++----------------------+----------------------+----------------------+----------------------+
+|      Theme Name      |        Extends       |      Views Path      |      Asset Path      |
++----------------------+----------------------+----------------------+----------------------+
+| theme1               |                      | theme1-views         | theme1-assets        |
+| theme2               | theme1               | theme6               | theme6               |
++----------------------+----------------------+----------------------+----------------------+
+```
 
 ### theme:create [THEME-NAME]
 
