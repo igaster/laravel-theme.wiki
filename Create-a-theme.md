@@ -14,9 +14,11 @@ Into your views path create a new folder and then create a `theme.json` file wit
 Important notes:
 
 - THEME_NAME the name of your theme. Can be any string.
-- ASSET_PATH is relative to public path.
-- VIEWS_PATH is actually your current folder. If you set to another value it will be ignored. The purpose of this setting is to provide some info to the theme:package command if you want to make a distirbutable theme package
+- ASSET_PATH is relative to public path. You should create this folder too!
+- VIEWS_PATH should be your current folder. If you set to another value it will be ignored. The purpose of this setting is to provide some info to the `theme:package` command if you want to make a distirbutable theme package
 - THEME_PARENT is the name of the parent theme. Set it to `null` if this is a stand-alone theme
+
+Tip: You can use `theme:create` command to automate these steps!
 
 ## Configure a theme within the `config/themes.php` file
 
