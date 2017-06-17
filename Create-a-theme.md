@@ -1,3 +1,5 @@
+Heads up: Defining a theme is completely **optional**. You may not create a configuration file as long as the defaults fits you! If a theme has not been registered at all then the default values will be used when you activate it.
+
 ## Configure a theme with a `themes.json` file
 
 **Tip:** You can use `theme:create` command to create a theme. These are the manual steps:
@@ -23,9 +25,7 @@ Important notes:
 
 ## Configure a theme within the `config/themes.php` file
 
-Heads up: Defining a theme is completely optional. You may not touch the config file as long as the defaults fits you! 
-If you want more control then you can define your themes in the `themes` array in [config/themes.php](https://github.com/igaster/laravel-theme/blob/master/src/config.php). 
-The format for every theme is very simple:
+You may want to override previous settings (or define a new theme) into your `config/themes.php`. Just add your theme into the `themes` array. The format for every theme is very simple:
 
 ```php
 // Select a name for your theme
@@ -63,5 +63,5 @@ The format for every theme is very simple:
     'key'           => 'value', 
 ],
 ```
+
 all settings are optional and can be omitted. Check the example in the configuration file... 
-If you are OK with the defaults then you don't even have to touch the configuration file. If a theme has not been registered then the default values will be used!
