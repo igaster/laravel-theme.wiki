@@ -1,12 +1,12 @@
-### `theme:list`
+### theme:list
 
 Will show a list of your installed themes
 
-### `theme:create <theme-name>`
+### theme:create [THEME-NAME]
 
 Will gather some informatin and create a new theme. This is an example:
 
-```
+```sh
 artisan theme:create
 
  Give theme name:
@@ -35,16 +35,16 @@ Summary:
  Create Theme? (yes/no) [yes]:
 ```
 
-### `theme:remove <theme-name>`
+### theme:remove [THEME-NAME]
 
 Will delete theme view & asset folders.
 
-### `theme:package`
+### theme:package [THEME-NAME]
 
 A distirbutable theme package will be created.
 
-Theme packages are archives that contain both the Views & Assets folder of a Theme. You may distribute a theme as a package and install it to any laravel application. Theme packages will be saved into `storage/themes` path.
+Theme packages are archives that contain both the Views & Assets folder of a Theme. You may distribute a theme as a package and install it to any laravel application. Theme packages will be stored into `storage/themes` path.
 
-### `theme:install`
+### theme:install
 
-Will instal a theme from a theme package. Views & Assets folders will be created for the theme.
+Will install a theme from a theme package. Views & Assets folders will be created for the theme. 
