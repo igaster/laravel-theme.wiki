@@ -1,3 +1,12 @@
+###### Documentation
+1. [Installation](1.-Installation)
+2. [Creating a theme](2.-Creating-a-theme)
+3. [Build your views](3.-Build-your-views)
+4. [Extending Themes](4.-Extending-Themes)
+5. [Setting the active theme](5.-Setting-the-active-theme)
+6. [Console Comands](6.-Console-Comands)
+7. [Asset Dependencies](7.-Asset-Dependencies)
+
 ###### Console Commands
 - [theme:list](6.-Console-Comands#themelist)
 - [theme:create](6.-Console-Comands#themecreate-theme-name)
