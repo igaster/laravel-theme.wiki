@@ -13,3 +13,4 @@
 - [theme:remove](6.-Console-Comands#themeremove-theme-name)
 - [theme:package](6.-Console-Comands#themepackage-theme-name)
 - [theme:install](6.-Console-Comands#themeinstall)
+- [theme:refresh-cache](6.-Console-Comands#themerefresh-cache)
