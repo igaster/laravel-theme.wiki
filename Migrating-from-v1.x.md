@@ -2,7 +2,12 @@ Some Breaking Changes have been introduced in version 2.0. If you have installed
 
 ## 1. Namespace changed 
 
-Package namespace has been changed from `igaster/laravelTheme` to `Igaster/LaravelTheme`. 
+Package namespace has been changed from `igaster\laravelTheme` to `Igaster\LaravelTheme`. On a typical setup there are three locations that should be updated:
+
+- Update `providers` array in `config\app.php`. Change decleration from `igaster\laravelTheme\themeServiceProvider::class` to `Igaster\LaravelTheme\themeServiceProvider::class`
+- Update `Facades` array in `config\app.php`. Change decleration from `'Theme'=>igaster\laravelTheme\Facades\Theme::class,` to `'Theme'=>Igaster\LaravelTheme\Facades\Theme::class,` 
+- If you are using setTheme middleware then you have to update the declaration at `routeMiddleware` in `app\Http\Kernel.php`. Change to `'setTheme' => \Igaster\LaravelTheme\Middleware\setTheme::class,`
+
 
 ## 2. Theme::config() & Theme::configSet
 
