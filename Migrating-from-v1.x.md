@@ -6,7 +6,7 @@ Package namespace has been changed from `igaster\laravelTheme` to `Igaster\Larav
 
 - Update `providers` array in `config\app.php`. Change decleration from `igaster\laravelTheme\themeServiceProvider::class` to `Igaster\LaravelTheme\themeServiceProvider::class`
 - Update `Facades` array in `config\app.php`. Change decleration from `'Theme'=>igaster\laravelTheme\Facades\Theme::class,` to `'Theme'=>Igaster\LaravelTheme\Facades\Theme::class,` 
-- If you are using setTheme middleware then you have to update the declaration at `routeMiddleware` in `app\Http\Kernel.php`. Change to `'setTheme' => \Igaster\LaravelTheme\Middleware\setTheme::class,`
+- If you are using setTheme middleware then you have to update the declaration at `routeMiddleware` array in file `app\Http\Kernel.php`. Change to `'setTheme'=>\Igaster\LaravelTheme\Middleware\setTheme::class,`
 
 
 ## 2. Theme::config() & Theme::configSet
