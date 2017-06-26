@@ -11,6 +11,9 @@ Package namespace has been changed from `igaster\laravelTheme` to `Igaster\Larav
 
 ## 2. Theme::config() & Theme::configSet
 
-- Theme::config('key','default') has been renamed to Theme:getSetting('key', 'default')
-- Theme::configSet('key','value') has been renamed to Theme:SetSetting('key', 'value')
+- `Theme::config('key','default')` has been renamed to `Theme:getSetting('key', 'default')`
+- `Theme::configSet('key','value')` has been renamed to `Theme:SetSetting('key', 'value')`
 
+## 3. Debug mode:
+
+Debug mode has been deprecated. You can remove the `debug` setting from `config/themes.php` file
