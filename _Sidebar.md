@@ -6,6 +6,13 @@
 5. [Setting the active theme](5.-Setting-the-active-theme)
 6. [Console Comands](6.-Console-Comands)
 7. [Asset Dependencies](7.-Asset-Dependencies)
+8. [Custom Error Pages](8.-Custom-Error-Pages)
+8. [Custom Error Pages](8.-Custom-Error-Pages)
+9. [Namespaced & Package views](9.-Namespaced-views)
+
+###### Migrating
+
+- [From v1.x to v2.x](Migrating-from-v1.x)
 
 ###### Console Commands
 - [theme:list](6.-Console-Comands#themelist)
