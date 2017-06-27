@@ -5,8 +5,10 @@
 4. [Extending Themes](4.-Extending-Themes)
 5. [Setting the active theme](5.-Setting-the-active-theme)
 6. [Console Comands](6.-Console-Comands)
+
+###### Advanced
+
 7. [Asset Dependencies](7.-Asset-Dependencies)
-8. [Custom Error Pages](8.-Custom-Error-Pages)
 8. [Custom Error Pages](8.-Custom-Error-Pages)
 9. [Namespaced & Package views](9.-Namespaced-views)
 
