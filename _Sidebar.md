@@ -11,6 +11,7 @@
 7. [Asset Dependencies](7.-Asset-Dependencies)
 8. [Custom Error Pages](8.-Custom-Error-Pages)
 9. [Namespaced & Package views](9.-Namespaced-views)
+10. [Markdown Emails](10.-Markdown-email-templates)
 
 ###### Migrating
 
