@@ -10,7 +10,7 @@ composer update igaster/laravel-theme --no-scripts
 ```
 
 - Change package declarations at `config/app.php` (See step #2# below)
-- Now you may execulte `php artisan optimize` from the command line
+- Now you may execulte `php artisan optimize` from the command line to complete installation
 
 ## 2. Namespace changed 
 
