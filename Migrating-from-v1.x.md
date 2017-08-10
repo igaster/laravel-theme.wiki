@@ -1,12 +1,12 @@
 Some Breaking Changes have been introduced in version 2.0. If you have installed v1.x then please follow the following steps to upgrade to current version:
 
-## 1. Updating to v2.x from v1.x
+## 1. Updating package to v2.x
 
 - Edit your `composer.json` file and change package version to: `"igaster/laravel-theme": "^2.0"`
 - Update your package but do not run post-update scripts because they will fail:
 
 ```
-    composer update igaster/laravel-theme --no-scripts
+composer update igaster/laravel-theme --no-scripts
 ```
 
 - Change package declarations at `config/app.php` (See step #2# below)
