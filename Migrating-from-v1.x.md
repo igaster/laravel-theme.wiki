@@ -3,7 +3,7 @@ Some Breaking Changes have been introduced in version 2.0. If you have installed
 ## 1. Updating package to v2.x
 
 - Edit your `composer.json` file and change package version to: `"igaster/laravel-theme": "^2.0"`
-- Update your package but do not run post-update scripts because they will fail:
+- Update your package but do not run post-update scripts (because artisan will fail):
 
 ```
 composer update igaster/laravel-theme --no-scripts
