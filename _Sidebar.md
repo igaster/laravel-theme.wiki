@@ -12,6 +12,7 @@
 8. [Custom Error Pages](8.-Custom-Error-Pages)
 9. [Namespaced & Package views](9.-Namespaced-views)
 10. [Markdown Emails](10.-Markdown-email-templates)
+11. [Laravel Mix Workflow](11.-Laravel-Mix-Workflow)
 
 ###### Migrating
 
