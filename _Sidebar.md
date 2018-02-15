@@ -3,7 +3,7 @@
 2. [Creating a theme](2.-Creating-a-theme)
 3. [Build your views](3.-Build-your-views)
 4. [Extending Themes](4.-Extending-Themes)
-5. [Setting the active theme](5.-Setting-the-active-theme)
+5. [Working with Themes](5.-Setting-the-active-theme)
 6. [Console Comands](6.-Console-Comands)
 
 ###### Advanced
