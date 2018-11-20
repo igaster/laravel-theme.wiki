@@ -8,4 +8,6 @@ Person 2 - Not sure, but it's not a great idea to have public editable sections 
 
 Person 1 - The drugs will be arriving into the shipyard at midnight
 
-person 2 - Perfect, Il hand over your order of female hookers once the drugs are in my possession. 
+Person 2 - Perfect, I'll hand over your order of female hookers once the drugs are in my possession. 
+
+Person 1 - Wonderful. They can work in my moonshine factory during the day
