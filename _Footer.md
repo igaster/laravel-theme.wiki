@@ -27,3 +27,5 @@ Person 5: Have you tried to turn it off and on again?
 Person 6 (to Person 4): Me
 
 Person 7 - Can we get back to the deal?
+
+Person 8 - Depends if you'll lower the cost.
