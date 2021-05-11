@@ -24,7 +24,7 @@ Package namespace has been changed from `igaster\laravelTheme` to `Igaster\Larav
 ## 3. Theme::config() & Theme::configSet
 
 - `Theme::config('key','default')` has been renamed to `Theme:getSetting('key', 'default')`
-- `Theme::configSet('key','value')` has been renamed to `Theme:SetSetting('key', 'value')`
+- `Theme::configSet('key','value')` has been renamed to `Theme:setSetting('key', 'value')`
 
 ## 4. Debug mode:
 
